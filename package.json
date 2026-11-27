@@ -1,0 +1,1 @@
+{"name":"sticker-go","version":"1.0.0","type":"module","scripts":{"start":"node index.js"},"dependencies":{"express":"^4.21.2","sharp":"^0.33.5","dotenv":"^16.4.7"}}
